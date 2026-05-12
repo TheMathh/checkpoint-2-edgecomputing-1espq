@@ -65,6 +65,6 @@ Instalar via **Ferramentas → Gerenciar Bibliotecas** na Arduino IDE:
 6. Observar a resposta do sistema pelos LEDs, buzzer e display LCD
 
 ## Integrantes
-   Mateus Alves Borges        RM 571424
-   Arthur de Sá               RM 569526
-   Anthony Leal Monteiro      RM 569616
+- Mateus Alves Borges        RM 571424
+- Arthur de Sá               RM 569526
+- Anthony Leal Monteiro      RM 569616
